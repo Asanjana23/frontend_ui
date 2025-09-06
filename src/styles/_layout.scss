@@ -1,0 +1,66 @@
+body {
+  font-family: $font-main;
+  background-color: $light-color;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, $primary-color, $secondary-color);
+  color: white;
+  padding: 1rem;
+  font-size: 1.3rem;
+
+  nav a {
+    color: white;
+    margin-left: 1.5rem;
+    text-decoration: none;
+
+    &:hover {
+      color: $dark-color;
+    }
+  }
+
+  .hamburger {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: $dark-color;
+  color: white;
+  min-height: 100vh;
+  padding: 1rem;
+  transition: all 0.3s;
+
+  a {
+    color: white;
+    display: block;
+    margin: 0.5rem 0;
+    text-decoration: none;
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+
+  &.mobile-hidden {
+    display: none;
+  }
+}
+
+/* Containers */
+.container-box {
+  background: white;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+  h3 {
+    @include section-title;
+  }
+}

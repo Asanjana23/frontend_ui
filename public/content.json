@@ -1,0 +1,59 @@
+{
+  "containers": [
+    {
+      "id": 1,
+      "title": "Explore the World of Books",
+      "images": [
+        { "src": "/images/download.jpeg" },
+        { "src": "/images/images.jpeg"},
+        { "src": "/images/photo1.jpeg"}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "About Open Library",
+      "description": "Open Library is a free online resource providing access to millions of books, authors, and categories across all genres."
+    },
+    {
+      "id": 3,
+      "title": "Popular Books",
+      "books": [
+        {
+            
+          "title": "Homeless: Growing Up Lesbian and Dyslexic in India",
+          "author": "K. Vaishali",
+          "cover": "/images/book1.png"
+        },
+        {
+          "title": "The Many Lives of Syeda X",
+          "author": "Neha Dixit",
+          "cover": "/images/book2.png"
+        },
+        {
+          "title": "The Many Lives of Syeda X (Alt. Cover)",
+          "author": "Neha Dixit",
+          "cover": "/images/book3.png"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Categories",
+      "categories": ["Fiction", "Non-Fiction", "Science", "Technology", "History"]
+    },
+    {
+      "id": 5,
+      "title": "Explore Library",
+      "buttons": ["Browse Books", "Join Community"]
+    },
+    {
+      "id": 6,
+      "title": "What Readers Say",
+      "reviews": [
+        "Open Library helped me find rare classics easily!",
+        "Best place for students and researchers.",
+        "Clean, free, and accessible reading platform."
+      ]
+    }
+  ]
+}
